@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hey there, I'm AaronFisherDev
 
-<!--
-**AaronFisherDev/AaronFisherDev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+There is no place like ~. Frontend developer.
 
-Here are some ideas to get you started:
+> Software developer — Thai & Latvian speaker — fishing & swimming 🎸
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Toolbox:** `SQL & PostgreSQL` · `Go` · `Java` · `Bash` · `Swift` · `JavaScript & Node.js`
+
+### Quick intro
+
+- 🌱 Learning English and Bulgarian
+- 💬 Ask me about performance
+- 🔭 Currently building a static site generator
+
+### Currently
+
+- 🔨 Building a weekend experiment
+- 🧪 Exploring CSS
+
+### Away from the keyboard
+
+- Enjoys birdwatching
+- Collecting hobbies faster than time
+
+_That's all for now — have a great day._
